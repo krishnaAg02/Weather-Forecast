@@ -1,0 +1,15 @@
+Python virtual environment
+
+venv/
+*.pyc
+pycache/
+
+OS-specific files
+
+.DS_Store
+Thumbs.db
+
+IDE/Editor config
+
+.vscode/
+.idea/
